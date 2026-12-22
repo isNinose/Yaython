@@ -1,0 +1,2480 @@
+{
+  "date": "2026-12-22",
+  "archive_sha256": "54c4f7d6a512470574a6af8b8e5a8733efce96cf0c5dfc1370367f7fdd597291",
+  "schema": "4.26.5",
+  "android_version": "4.30.1",
+  "csv": {
+    "first": 179,
+    "second": 194,
+    "common": 174,
+    "unique": 199
+  },
+  "definitions": {
+    "web": 96,
+    "external_auth": 17,
+    "android": 431
+  },
+  "android_classes": {
+    "Web3WalletApi": 69,
+    "UserApi": 62,
+    "GroupApi": 51,
+    "PostApi": 45,
+    "ChatApi": 31,
+    "CallApi": 23,
+    "GiftApi": 21,
+    "UserIdentityApi": 17,
+    "LoginApi": 14,
+    "MiscApi": 11,
+    "ThreadApi": 11,
+    "CampaignApi": 10,
+    "ReviewApi": 7,
+    "DevApi": 6,
+    "PalRaceApi": 5,
+    "BlockApi": 4,
+    "CommonApi": 4,
+    "MuteKeywordApi": 4,
+    "PaymentApi": 4,
+    "SearchApi": 4,
+    "CassandraApi": 3,
+    "ConfigApi": 3,
+    "HiddenApi": 3,
+    "InternalIdCardCheckApi": 3,
+    "GameApi": 2,
+    "PalGachaApi": 2,
+    "TwitterOAuth1aService": 2,
+    "TwitterOAuth2Service": 2,
+    "AIPacaApi": 1,
+    "DAppApi": 1,
+    "FileUploadApi": 1,
+    "IdCardCheckApi": 1,
+    "TextTranslationApi": 1,
+    "TwitterAccountService": 1,
+    "WalletApi": 1,
+    "YoutubeApi": 1
+  },
+  "findings": {
+    "F-A1": "高",
+    "F-A2": "高",
+    "F-A3": "高",
+    "F-01": "中",
+    "F-02": "中",
+    "F-05": "中",
+    "F-A4": "中",
+    "F-A5": "中",
+    "F-A6": "中",
+    "F-A7": "中",
+    "F-A8": "中",
+    "F-A9": "中",
+    "F-04": "低",
+    "F-06": "低",
+    "F-A10": "低",
+    "F-A11": "低",
+    "F-A12": "低",
+    "F-03": "情報",
+    "F-07": "情報",
+    "F-08": "情報"
+  },
+  "operations": [
+    {
+      "service": "activities",
+      "name": "get_user_activities",
+      "method": "GET",
+      "path": "/api/v2/user_activities",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "activities",
+      "name": "get_user_activities_v1",
+      "method": "GET",
+      "path": "/api/user_activities",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "apps",
+      "name": "get_app_config",
+      "method": "GET",
+      "path": "/api/apps/{app}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "auth",
+      "name": "oauth_token",
+      "method": "POST",
+      "path": "/api/v1/oauth/token",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "buckets",
+      "name": "get_bucket_presigned_urls",
+      "method": "GET",
+      "path": "/v1/buckets/presigned_urls",
+      "sources": [
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "bulk_invite_to_call",
+      "method": "POST",
+      "path": "/v1/calls/{call_id}/bulk_invite",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "bump_call",
+      "method": "POST",
+      "path": "/v1/calls/{call_id}/bump",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "generate_call_action_signature",
+      "method": "POST",
+      "path": "/v1/calls/action_signature/generate",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "get_agora_rtm_token",
+      "method": "GET",
+      "path": "/v3/calls/{call_id}/agora_rtm_token",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "get_call_bgms",
+      "method": "GET",
+      "path": "/v1/calls/bgm",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "get_call_gift_history",
+      "method": "GET",
+      "path": "/v1/calls/{call_id}/gift_transactions",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "get_call_participant",
+      "method": "GET",
+      "path": "/v1/calls/{callId}/participants/{callUserId}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "get_conference_call",
+      "method": "GET",
+      "path": "/v2/calls/conferences/{call_id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "get_invitable_call_users",
+      "method": "GET",
+      "path": "/v1/calls/{call_id}/users/invitable",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "get_phone_status",
+      "method": "GET",
+      "path": "/v1/calls/phone_status/{opponent_id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "invite_to_call",
+      "method": "POST",
+      "path": "/v2/calls/invite",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "invite_to_conference_call",
+      "method": "POST",
+      "path": "/v1/calls/conference_calls/{call_id}/invite",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "kick_from_conference_call",
+      "method": "POST",
+      "path": "/v3/calls/conference_calls/{call_id}/kick",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "leave_agora_channel",
+      "method": "POST",
+      "path": "/v1/calls/leave_agora_channel",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "leave_conference_call",
+      "method": "POST",
+      "path": "/v1/calls/leave_conference_call",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "start_conference_call",
+      "method": "POST",
+      "path": "/v2/calls/start_conference_call",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "update_call",
+      "method": "PUT",
+      "path": "/v1/calls/{call_id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "update_call_user",
+      "method": "PUT",
+      "path": "/v1/calls/{call_id}/users/{user_id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "calls",
+      "name": "validate_call_action_signature",
+      "method": "GET",
+      "path": "/v2/calls/action_signature/validate",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "accept_chat_request",
+      "method": "POST",
+      "path": "/v1/chat_rooms/accept_chat_request",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "create_chat_room",
+      "method": "POST",
+      "path": "/v3/chat_rooms/new",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "create_chat_room_v1",
+      "method": "POST",
+      "path": "/v1/chat_rooms/new",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "delete_chat_message",
+      "method": "DELETE",
+      "path": "/v1/chat_rooms/{room_id}/messages/{message_id}/delete",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "delete_chat_rooms",
+      "method": "POST",
+      "path": "/v1/chat_rooms/mass_destroy",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "get_chat_messages",
+      "method": "GET",
+      "path": "/v2/chat_rooms/{id}/messages",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "get_chat_request_count",
+      "method": "GET",
+      "path": "/v1/chat_rooms/total_chat_request",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "get_chat_requests",
+      "method": "GET",
+      "path": "/v1/chat_rooms/request_list",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "get_chat_room",
+      "method": "GET",
+      "path": "/v2/chat_rooms/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "get_chat_unread_status",
+      "method": "GET",
+      "path": "/v1/chat_rooms/unread_status",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "get_main_chat_rooms",
+      "method": "GET",
+      "path": "/v1/chat_rooms/main_list",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "get_updated_chat_rooms",
+      "method": "GET",
+      "path": "/v2/chat_rooms/update",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "invite_to_chat_room",
+      "method": "POST",
+      "path": "/v2/chat_rooms/{id}/invite",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "kick_from_chat_room",
+      "method": "POST",
+      "path": "/v2/chat_rooms/{id}/kick",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "pin_chat_room",
+      "method": "POST",
+      "path": "/v1/chat_rooms/{id}/pinned",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "read_chat_attachments",
+      "method": "POST",
+      "path": "/v1/chat_rooms/{id}/attachments_read",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "read_chat_message",
+      "method": "POST",
+      "path": "/v2/chat_rooms/{id}/messages/{message_id}/read",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "read_chat_videos",
+      "method": "POST",
+      "path": "/v1/chat_rooms/{id}/videos_read",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "remove_chat_room_background",
+      "method": "DELETE",
+      "path": "/v2/chat_rooms/{id}/background",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "report_chat_room",
+      "method": "POST",
+      "path": "/v3/chat_rooms/{chat_room_id}/report",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "send_chat_message",
+      "method": "POST",
+      "path": "/v3/chat_rooms/{id}/messages/new",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "unpin_chat_room",
+      "method": "DELETE",
+      "path": "/v1/chat_rooms/{id}/pinned",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "chat_rooms",
+      "name": "update_chat_room",
+      "method": "POST",
+      "path": "/v3/chat_rooms/{id}/edit",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "conversations",
+      "name": "get_conversation",
+      "method": "GET",
+      "path": "/v2/conversations/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "conversations",
+      "name": "get_root_posts",
+      "method": "GET",
+      "path": "/v2/conversations/root_posts",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "email_verification_urls",
+      "name": "request_email_verification",
+      "method": "POST",
+      "path": "/v1/email_verification_urls",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "games",
+      "name": "list_game_apps",
+      "method": "GET",
+      "path": "/v1/games/apps",
+      "sources": [
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "games",
+      "name": "list_game_walkthroughs",
+      "method": "GET",
+      "path": "/v1/games/apps/{app_id}/walkthroughs",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "genres",
+      "name": "list_genres",
+      "method": "GET",
+      "path": "/v1/genres",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "gifts",
+      "name": "list_gifts",
+      "method": "GET",
+      "path": "/v2/gifts",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "group_mute",
+      "name": "list_muted_group_users",
+      "method": "GET",
+      "path": "/v1/group_mute/{id}/muted_users",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "group_mute",
+      "name": "mute_group_user",
+      "method": "POST",
+      "path": "/v1/group_mute/{id}/mute/{user_id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "group_mute",
+      "name": "unmute_group_user",
+      "method": "DELETE",
+      "path": "/v1/group_mute/{id}/unmute/{user_id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "accept_group_join_request",
+      "method": "POST",
+      "path": "/v1/groups/{id}/accept/{userId}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "accept_group_transfer",
+      "method": "PUT",
+      "path": "/v1/groups/{id}/transfer",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "ban_group_user",
+      "method": "POST",
+      "path": "/v1/groups/{id}/ban/{userId}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "cancel_group_transfer",
+      "method": "DELETE",
+      "path": "/v1/groups/{id}/transfer",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "create_group",
+      "method": "POST",
+      "path": "/v3/groups/new",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "decline_group_join_request",
+      "method": "POST",
+      "path": "/v1/groups/{id}/decline/{userId}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "deputize_group_users",
+      "method": "PUT",
+      "path": "/v1/groups/{id}/deputize",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "deputize_group_users_mass",
+      "method": "POST",
+      "path": "/v3/groups/{group_id}/deputize/mass",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "fire_group_user",
+      "method": "POST",
+      "path": "/v1/groups/{group_id}/fire/{user_id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_community_campaign_group_leaderboard",
+      "method": "GET",
+      "path": "/v1/community_campaign/group_leaderboard",
+      "sources": [
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_community_campaign_status",
+      "method": "GET",
+      "path": "/v1/community_campaign",
+      "sources": [
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_community_campaign_user_leaderboard",
+      "method": "GET",
+      "path": "/v1/community_campaign/groups/{id}/user_leaderboard",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_group",
+      "method": "GET",
+      "path": "/v1/groups/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_group_ban_list",
+      "method": "GET",
+      "path": "/v1/groups/{id}/ban_list",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_group_create_quota",
+      "method": "GET",
+      "path": "/v1/groups/created_quota",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_group_gift_history",
+      "method": "GET",
+      "path": "/v1/groups/{group_id}/gift_history",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_group_gift_transactions",
+      "method": "GET",
+      "path": "/v1/groups/{group_id}/gift_transactions",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_group_highlights",
+      "method": "GET",
+      "path": "/v1/groups/{group_id}/highlights",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_group_member",
+      "method": "GET",
+      "path": "/v1/groups/{id}/members/{userId}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_group_members",
+      "method": "GET",
+      "path": "/v2/groups/{id}/members",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_group_received_gift_senders",
+      "method": "GET",
+      "path": "/v1/groups/{group_id}/received_gifts/{gift_id}/senders",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_group_unread_status",
+      "method": "GET",
+      "path": "/v1/groups/unread_status",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_invitable_group_users",
+      "method": "GET",
+      "path": "/v1/groups/{group_id}/users/invitable",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_joined_group_statuses",
+      "method": "GET",
+      "path": "/v1/groups/joined_statuses",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_relatable_groups",
+      "method": "GET",
+      "path": "/v1/groups/{id}/relatable",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_related_groups",
+      "method": "GET",
+      "path": "/v1/groups/{id}/related",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "get_user_group_list",
+      "method": "GET",
+      "path": "/v1/groups/user_group_list",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "invite_to_group",
+      "method": "POST",
+      "path": "/v1/groups/{id}/invite",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "join_group",
+      "method": "POST",
+      "path": "/v1/groups/{id}/join",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "leave_group",
+      "method": "DELETE",
+      "path": "/v1/groups/{id}/leave",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "list_group_categories",
+      "method": "GET",
+      "path": "/v1/groups/categories",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "list_groups",
+      "method": "GET",
+      "path": "/v2/groups",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "list_my_groups",
+      "method": "GET",
+      "path": "/v2/groups/mine",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "pin_group_highlight_post",
+      "method": "PUT",
+      "path": "/v1/groups/{group_id}/highlights/{post_id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "remove_group_cover",
+      "method": "DELETE",
+      "path": "/v3/groups/{id}/cover",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "remove_group_deputies",
+      "method": "DELETE",
+      "path": "/v1/groups/{id}/deputize",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "remove_group_icon",
+      "method": "DELETE",
+      "path": "/v3/groups/{id}/icon",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "remove_related_groups",
+      "method": "DELETE",
+      "path": "/v1/groups/{id}/related",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "report_group",
+      "method": "POST",
+      "path": "/v3/groups/{group_id}/report",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "request_group_walkthrough",
+      "method": "POST",
+      "path": "/v1/groups/{id}/request_walkthrough",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "search_group_posts",
+      "method": "GET",
+      "path": "/v2/groups/{id}/posts/search",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "set_group_title",
+      "method": "POST",
+      "path": "/v1/groups/{id}/set_title",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "take_over_group",
+      "method": "POST",
+      "path": "/v1/groups/{id}/take_over",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "transfer_group",
+      "method": "POST",
+      "path": "/v3/groups/{id}/transfer",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "unban_group_user",
+      "method": "POST",
+      "path": "/v1/groups/{id}/unban/{userId}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "unpin_group_highlight_post",
+      "method": "DELETE",
+      "path": "/v1/groups/{group_id}/highlights/{post_id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "update_group",
+      "method": "POST",
+      "path": "/v3/groups/{id}/update",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "update_related_groups",
+      "method": "PUT",
+      "path": "/v1/groups/{id}/related",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "visit_group",
+      "method": "POST",
+      "path": "/v1/groups/{id}/visit",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "withdraw_group_deputy",
+      "method": "PUT",
+      "path": "/v1/groups/{group_id}/deputize/{user_id}/withdraw",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "groups",
+      "name": "withdraw_group_transfer",
+      "method": "PUT",
+      "path": "/v1/groups/{id}/transfer/withdraw",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "hidden",
+      "name": "create_mute_keyword",
+      "method": "POST",
+      "path": "/v1/hidden/words",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "hidden",
+      "name": "delete_mute_keyword",
+      "method": "DELETE",
+      "path": "/v1/hidden/words",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "hidden",
+      "name": "hide_chats",
+      "method": "POST",
+      "path": "/v1/hidden/chats",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "hidden",
+      "name": "hide_users",
+      "method": "POST",
+      "path": "/v1/hidden/users",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "hidden",
+      "name": "list_hidden_chats",
+      "method": "GET",
+      "path": "/v1/hidden/chats",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "hidden",
+      "name": "list_hidden_users",
+      "method": "GET",
+      "path": "/v1/hidden/users",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "hidden",
+      "name": "list_mute_keywords",
+      "method": "GET",
+      "path": "/v1/hidden/words",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "hidden",
+      "name": "unhide_chats",
+      "method": "DELETE",
+      "path": "/v1/hidden/chats",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "hidden",
+      "name": "unhide_users",
+      "method": "DELETE",
+      "path": "/v1/hidden/users",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "hidden",
+      "name": "update_mute_keyword",
+      "method": "PUT",
+      "path": "/v1/hidden/words/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "moderation",
+      "name": "get_banned_words",
+      "method": "GET",
+      "path": "/{countryApiValue}/api/v2/banned_words",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "moderation",
+      "name": "get_popular_words",
+      "method": "GET",
+      "path": "/{countryApiValue}/api/apps/{app}/popular_words",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "notification_settings",
+      "name": "get_group_notification_settings",
+      "method": "GET",
+      "path": "/v2/notification_settings/groups/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "notification_settings",
+      "name": "update_chat_room_notification_settings",
+      "method": "POST",
+      "path": "/v2/notification_settings/chat_rooms/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "notification_settings",
+      "name": "update_group_notification_settings",
+      "method": "POST",
+      "path": "/v2/notification_settings/groups/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "pinned",
+      "name": "pin_group",
+      "method": "POST",
+      "path": "/v1/pinned/groups",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "pinned",
+      "name": "pin_post",
+      "method": "POST",
+      "path": "/v1/pinned/posts",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "pinned",
+      "name": "pin_review",
+      "method": "POST",
+      "path": "/v1/pinned/reviews",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "pinned",
+      "name": "unpin_group",
+      "method": "DELETE",
+      "path": "/v1/pinned/groups/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "pinned",
+      "name": "unpin_post",
+      "method": "DELETE",
+      "path": "/v1/pinned/posts/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "pinned",
+      "name": "unpin_review",
+      "method": "DELETE",
+      "path": "/v1/pinned/reviews/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "create_conference_call_post",
+      "method": "POST",
+      "path": "/v2/posts/new_conference_call",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "create_post",
+      "method": "POST",
+      "path": "/v3/posts/new",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "create_share_post",
+      "method": "POST",
+      "path": "/v2/posts/new_share_post",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "delete_all_posts",
+      "method": "POST",
+      "path": "/v1/posts/delete_all_post",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "delete_posts",
+      "method": "POST",
+      "path": "/v2/posts/mass_destroy",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_active_call_post",
+      "method": "GET",
+      "path": "/v1/posts/active_call",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_call_followers_timeline",
+      "method": "GET",
+      "path": "/v2/posts/call_followers_timeline",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_call_timeline",
+      "method": "GET",
+      "path": "/v2/posts/call_timeline",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_following_timeline",
+      "method": "GET",
+      "path": "/v2/posts/following_timeline",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_group_calls",
+      "method": "GET",
+      "path": "/v1/posts/group_calls",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_group_timeline",
+      "method": "GET",
+      "path": "/v2/posts/group_timeline",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_my_posts",
+      "method": "GET",
+      "path": "/v2/posts/mine",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_post",
+      "method": "GET",
+      "path": "/v2/posts/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_post_gift_transactions",
+      "method": "GET",
+      "path": "/v1/posts/{post_id}/gift_transactions",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_post_likers",
+      "method": "GET",
+      "path": "/v1/posts/{id}/likers",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_post_reposts",
+      "method": "GET",
+      "path": "/v2/posts/{id}/reposts",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_post_url_metadata",
+      "method": "GET",
+      "path": "/v2/posts/url_metadata",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_posts_by_ids",
+      "method": "GET",
+      "path": "/v2/posts/multiple",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_posts_by_tag",
+      "method": "GET",
+      "path": "/v2/posts/tags/{tag}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_recent_engagement_posts",
+      "method": "GET",
+      "path": "/v2/posts/recent_engagement",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_recommended_post_tags",
+      "method": "POST",
+      "path": "/v1/posts/recommended_tag",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_recommended_timeline",
+      "method": "GET",
+      "path": "/v2/posts/recommended_timeline",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_timeline",
+      "method": "GET",
+      "path": "/v2/posts/{noreply_mode}timeline",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "get_user_timeline",
+      "method": "GET",
+      "path": "/v2/posts/user_timeline",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "like_posts",
+      "method": "POST",
+      "path": "/v2/posts/like",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "move_post_to_specific_thread",
+      "method": "PUT",
+      "path": "/v3/posts/{id}/move_to_thread/{thread_id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "move_post_to_thread",
+      "method": "POST",
+      "path": "/v3/posts/{id}/move_to_thread",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "pin_group_post",
+      "method": "PUT",
+      "path": "/v2/posts/group_pinned_post",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "report_post",
+      "method": "POST",
+      "path": "/v3/posts/{post_id}/report",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "repost",
+      "method": "POST",
+      "path": "/v3/posts/repost",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "search_posts",
+      "method": "GET",
+      "path": "/v2/posts/search",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "unlike_post",
+      "method": "POST",
+      "path": "/v1/posts/{id}/unlike",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "unpin_group_post",
+      "method": "DELETE",
+      "path": "/v2/posts/group_pinned_post",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "update_post",
+      "method": "PUT",
+      "path": "/v3/posts/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "validate_post",
+      "method": "POST",
+      "path": "/v1/posts/validate",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "posts",
+      "name": "view_post_video",
+      "method": "POST",
+      "path": "/v1/posts/videos/{videoId}/view",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "received_gifts",
+      "name": "get_received_gift_senders",
+      "method": "GET",
+      "path": "/v1/received_gifts/{gift_id}/senders",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "received_gifts",
+      "name": "get_received_gift_transaction",
+      "method": "GET",
+      "path": "/v1/received_gifts/{gift_transaction_uuid}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "received_gifts",
+      "name": "list_received_gifts",
+      "method": "GET",
+      "path": "/v2/received_gifts",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "received_gifts",
+      "name": "list_received_gifts_v1",
+      "method": "GET",
+      "path": "/v1/received_gifts",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "sticker_packs",
+      "name": "list_sticker_packs",
+      "method": "GET",
+      "path": "/v2/sticker_packs",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "surveys",
+      "name": "vote_survey",
+      "method": "POST",
+      "path": "/v2/surveys/{id}/vote",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "threads",
+      "name": "add_thread_member",
+      "method": "POST",
+      "path": "/v1/threads/{thread_id}/members/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "threads",
+      "name": "create_thread",
+      "method": "POST",
+      "path": "/v1/threads",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "threads",
+      "name": "create_thread_post",
+      "method": "POST",
+      "path": "/v1/threads/{id}/posts",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "threads",
+      "name": "delete_thread",
+      "method": "DELETE",
+      "path": "/v1/threads/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "threads",
+      "name": "get_joined_thread_statuses",
+      "method": "GET",
+      "path": "/v1/threads/joined_statuses",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "threads",
+      "name": "get_thread",
+      "method": "GET",
+      "path": "/v1/threads/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "threads",
+      "name": "get_thread_posts",
+      "method": "GET",
+      "path": "/v1/threads/{id}/posts",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "threads",
+      "name": "list_threads",
+      "method": "GET",
+      "path": "/v1/threads",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "threads",
+      "name": "remove_thread_member",
+      "method": "DELETE",
+      "path": "/v1/threads/{thread_id}/members/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "threads",
+      "name": "update_thread",
+      "method": "PUT",
+      "path": "/v1/threads/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "agree_policy",
+      "method": "POST",
+      "path": "/v1/users/policy_agreements/{type}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "block_user",
+      "method": "POST",
+      "path": "/v1/users/{id}/block",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "change_email",
+      "method": "PUT",
+      "path": "/v1/users/change_email",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "change_password",
+      "method": "PUT",
+      "path": "/v1/users/change_password",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "create_bookmark",
+      "method": "PUT",
+      "path": "/v1/users/{user_id}/bookmarks/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "create_review",
+      "method": "POST",
+      "path": "/v1/users/reviews",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "delete_bookmark",
+      "method": "DELETE",
+      "path": "/v1/users/{user_id}/bookmarks/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "delete_footprint",
+      "method": "DELETE",
+      "path": "/v2/users/{user_id}/footprints/{footprint_id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "delete_my_reviews",
+      "method": "DELETE",
+      "path": "/v1/users/reviews",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "disable_two_factor_auth",
+      "method": "PUT",
+      "path": "/v1/users/secret/disable",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "edit_user",
+      "method": "POST",
+      "path": "/v3/users/edit",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "edit_user_v2",
+      "method": "POST",
+      "path": "/v2/users/edit",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "enable_two_factor_auth",
+      "method": "PUT",
+      "path": "/v1/users/secret/enable",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "follow_user",
+      "method": "POST",
+      "path": "/v2/users/{id}/follow",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "follow_users",
+      "method": "POST",
+      "path": "/v2/users/follow",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_active_followings",
+      "method": "GET",
+      "path": "/v1/users/active_followings",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_additional_notification_setting",
+      "method": "GET",
+      "path": "/v1/users/additonal_notification_setting",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_blocked_user_ids",
+      "method": "GET",
+      "path": "/v1/users/block_ids",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_blocked_users",
+      "method": "POST",
+      "path": "/v2/users/blocked",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_bookmarked_posts",
+      "method": "GET",
+      "path": "/v1/users/{user_id}/bookmarks",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_chatable_followings",
+      "method": "POST",
+      "path": "/v1/users/followings/chatable",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_default_settings",
+      "method": "GET",
+      "path": "/v1/users/default_settings",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_follow_request_count",
+      "method": "GET",
+      "path": "/v2/users/follow_requests_count",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_follow_requests",
+      "method": "GET",
+      "path": "/v2/users/follow_requests",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_followings_born_today",
+      "method": "GET",
+      "path": "/v1/users/following_born_today",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_footprints",
+      "method": "GET",
+      "path": "/v3/users/footprints",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_fresh_user",
+      "method": "GET",
+      "path": "/v2/users/fresh/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_hima_users",
+      "method": "GET",
+      "path": "/v2/users/hima_users",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_my_reviews",
+      "method": "GET",
+      "path": "/v1/users/reviews/mine",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_policy_agreements",
+      "method": "GET",
+      "path": "/v1/users/policy_agreements",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_recommended_follow_users",
+      "method": "GET",
+      "path": "/v1/users/{id}/follow_recommended",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_reset_counters",
+      "method": "GET",
+      "path": "/v1/users/reset_counters",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_two_factor_auth_request_info",
+      "method": "GET",
+      "path": "/v1/users/secret",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_two_factor_auth_status",
+      "method": "GET",
+      "path": "/v1/users/secret/status",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_user",
+      "method": "GET",
+      "path": "/v2/users/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_user_by_qr",
+      "method": "GET",
+      "path": "/v1/users/qr_codes/{qr}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_user_custom_definitions",
+      "method": "GET",
+      "path": "/v1/users/custom_definitions",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_user_followers",
+      "method": "GET",
+      "path": "/v3/users/{id}/followers",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_user_followings",
+      "method": "GET",
+      "path": "/v3/users/{id}/followings",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_user_gift_transactions",
+      "method": "GET",
+      "path": "/v1/users/{user_id}/gift_transactions",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_user_info",
+      "method": "GET",
+      "path": "/v2/users/info/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_user_interests",
+      "method": "GET",
+      "path": "/v1/users/interests",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_user_presigned_url",
+      "method": "GET",
+      "path": "/v1/users/presigned_url",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_user_reviews",
+      "method": "GET",
+      "path": "/v2/users/reviews/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_user_timestamp",
+      "method": "GET",
+      "path": "/v2/users/timestamp",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_users_by_ids",
+      "method": "GET",
+      "path": "/v1/users/list_id",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "get_web_socket_token",
+      "method": "GET",
+      "path": "/v1/users/ws_token",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "login_with_email",
+      "method": "POST",
+      "path": "/v3/users/login_with_email",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "logout",
+      "method": "POST",
+      "path": "/v1/users/logout",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "ping_alive",
+      "method": "POST",
+      "path": "/v1/users/alive",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "remove_cover_image",
+      "method": "POST",
+      "path": "/v2/users/remove_cover_image",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "remove_profile_photo",
+      "method": "POST",
+      "path": "/v2/users/remove_profile_photo",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "reply_to_review",
+      "method": "POST",
+      "path": "/v2/users/reviews/{id}",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "report_user",
+      "method": "POST",
+      "path": "/v3/users/{user_id}/report",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "request_follow",
+      "method": "POST",
+      "path": "/v2/users/{target_id}/follow_request",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "resend_confirm_email",
+      "method": "POST",
+      "path": "/v2/users/resend_confirm_email",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "reset_counters",
+      "method": "POST",
+      "path": "/v1/users/reset_counters",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "reset_password",
+      "method": "PUT",
+      "path": "/v1/users/reset_password",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "search_users",
+      "method": "GET",
+      "path": "/v1/users/search",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "set_hima",
+      "method": "POST",
+      "path": "/v1/users/hima",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "unblock_user",
+      "method": "POST",
+      "path": "/v2/users/{id}/unblock",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "unfollow_user",
+      "method": "POST",
+      "path": "/v2/users/{id}/unfollow",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "update_additional_notification_setting",
+      "method": "POST",
+      "path": "/v1/users/additonal_notification_setting",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "update_language",
+      "method": "PUT",
+      "path": "/v1/users/language",
+      "sources": [
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "update_login",
+      "method": "POST",
+      "path": "/v3/users/login_update",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    },
+    {
+      "service": "users",
+      "name": "update_user_interests",
+      "method": "PUT",
+      "path": "/v1/users/interests",
+      "sources": [
+        "csv179",
+        "csv194",
+        "android"
+      ]
+    }
+  ]
+}
